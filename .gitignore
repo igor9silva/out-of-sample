@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env*
+private/
+runs/
+.DS_Store
+*.key
+*.pem
